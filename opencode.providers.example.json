@@ -1,0 +1,192 @@
+{
+  "mcp": {
+    "servers": {
+      "browse": {
+        "type": "local",
+        "command": [
+          "/home/imash/.local/bin/browse",
+          "mcp"
+        ],
+        "cwd": "/home/imash",
+        "pool": true,
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        }
+      }
+    }
+  },
+  "providers": {
+    "blockrun-free": {
+      "name": "BlockRun (Free, no key)",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "models": {
+        "nvidia/nemotron-3.5-lightning": {
+          "name": "Nemotron 3.5 Lightning (1M ctx)"
+        },
+        "nvidia/nemotron-3-super-120b": {
+          "name": "Nemotron 3 Super 120B"
+        },
+        "nvidia/nemotron-3-ultra-550b": {
+          "name": "Nemotron 3 Ultra 550B (1M ctx)"
+        },
+        "nvidia/minimax-m3.1-flash": {
+          "name": "MiniMax M3.1 Flash (1M ctx)"
+        },
+        "stepfun/step-5-preview": {
+          "name": "Step 5 Preview (1M ctx)"
+        },
+        "thinkingmachines/inkling-2-small": {
+          "name": "Inkling 2 Small (1M ctx)"
+        }
+      },
+      "settings": {
+        "baseURL": "https://blockrun.ai/api/v1"
+      },
+      "env": [
+        "BLOCKRUN_API_KEY"
+      ]
+    },
+    "kilo-free": {
+      "name": "Kilo AI Gateway (Free)",
+      "env": [
+        "KILO_API_KEY"
+      ],
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://ai-gateway.kilo.ai/api/v1"
+      },
+      "models": {
+        "nvidia/nemotron-3.5-lightning:free": {
+          "name": "Nemotron 3.5 Lightning (free)"
+        },
+        "nvidia/nemotron-3.5-super-vl:free": {
+          "name": "Nemotron 3.5 Super VL (free)"
+        },
+        "nvidia/nemotron-3-ultra-550b-a55b:free": {
+          "name": "Nemotron 3 Ultra 550B (free)"
+        },
+        "baidu/ernie-5.5-flash-preview:free": {
+          "name": "ERNIE 5.5 Flash Preview (free)"
+        },
+        "kilo-auto/free": {
+          "name": "Kilo Auto (free)"
+        }
+      }
+    },
+    "ovh-free": {
+      "name": "OVH AI Endpoints (Free, EU)",
+      "env": [
+        "OVH_AI_ENDPOINTS_API_KEY"
+      ],
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1"
+      },
+      "models": {
+        "gpt-oss-120b": {
+          "name": "GPT OSS 120B"
+        },
+        "gpt-oss-20b": {
+          "name": "GPT OSS 20B"
+        },
+        "Qwen3.8-27B": {
+          "name": "Qwen 3.8 27B"
+        },
+        "DeepSeek-V4.1-Flash-1017": {
+          "name": "DeepSeek V4.1 Flash 1017 (1.1M ctx)"
+        },
+        "gemma-4-26b-a4b": {
+          "name": "Gemma 4 26B A4B"
+        },
+        "Meta-Llama-3_3-70B-Instruct": {
+          "name": "Llama 3.3 70B Instruct"
+        },
+        "Mistral-Small-3.2-24B-Instruct-2506": {
+          "name": "Mistral Small 3.2 24B"
+        }
+      }
+    },
+    "groq-free": {
+      "name": "Groq (Free)",
+      "env": [
+        "GROQ_API_KEY"
+      ],
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://api.groq.com/openai/v1"
+      },
+      "models": {
+        "openai/gpt-oss-120b": {
+          "name": "GPT OSS 120B"
+        },
+        "openai/gpt-oss-20b": {
+          "name": "GPT OSS 20B"
+        },
+        "qwen/qwen3.8-27b": {
+          "name": "Qwen 3.8 27B"
+        },
+        "meta-llama/llama-4-scout-17b-16e-instruct": {
+          "name": "Llama 4 Scout 17B"
+        },
+        "llama-3.3-70b-versatile": {
+          "name": "Llama 3.3 70B Versatile"
+        }
+      }
+    },
+    "openrouter-free": {
+      "name": "OpenRouter (Free models)",
+      "env": [
+        "OPENROUTER_API_KEY"
+      ],
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://openrouter.ai/api/v1"
+      },
+      "models": {
+        "google/gemma-4-31b-it:free": {
+          "name": "Gemma 4 31B IT (free)"
+        },
+        "google/gemma-4-26b-a4b-it:free": {
+          "name": "Gemma 4 26B A4B IT (free)"
+        },
+        "nvidia/nemotron-3-super-120b-a12b:free": {
+          "name": "Nemotron 3 Super 120B (free)"
+        },
+        "deepseek/deepseek-v4-flash:free": {
+          "name": "DeepSeek V4 Flash (free)"
+        },
+        "qwen/qwen3.8-27b:free": {
+          "name": "Qwen 3.8 27B (free)"
+        }
+      }
+    },
+    "nvidia-nim-free": {
+      "name": "NVIDIA NIM (Free trial)",
+      "env": [
+        "NVIDIA_NIM_API_KEY"
+      ],
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://integrate.api.nvidia.com/v1"
+      },
+      "models": {
+        "nvidia/nemotron-3.5-lightning": {
+          "name": "Nemotron 3.5 Lightning"
+        },
+        "nvidia/nemotron-3-super-120b-a12b": {
+          "name": "Nemotron 3 Super 120B"
+        },
+        "z-ai/glm-5.3-flash": {
+          "name": "GLM 5.3 Flash"
+        },
+        "deepseek-ai/deepseek-v4.1-flash": {
+          "name": "DeepSeek V4.1 Flash"
+        },
+        "meta/llama-3.3-70b-instruct": {
+          "name": "Llama 3.3 70B Instruct"
+        }
+      }
+    }
+  },
+  "model": "blockrun-free/nvidia/nemotron-3.5-lightning"
+}

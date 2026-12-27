@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+PORT="${FREE_MODELS_GUI_PORT:-18767}"
+"$HOME/.config/opencode/open-free-models-gui.sh" >/dev/null 2>&1 || true
+echo "http://127.0.0.1:${PORT}/"
