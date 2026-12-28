@@ -1,6 +1,6 @@
 [Desktop Entry]
 Name=OpenCode Free Models
-Exec=/home/imash/.local/bin/free-models-gui
+Exec=free-models-gui
 Icon=utilities-system-monitor
 Type=Application
 Terminal=false

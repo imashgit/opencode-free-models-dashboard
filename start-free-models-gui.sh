@@ -11,7 +11,7 @@ if curl -fsS --max-time 0.3 "$URL" | grep -q "OpenCode Free Models Dashboard" 2>
   exit 0
 fi
 
-nohup /home/imash/miniforge3/bin/python3 /home/imash/.config/opencode/free-models-gui.py --no-open >"$LOG" 2>&1 &
+nohup python3 /home/imash/.config/opencode/free-models-gui.py --no-open >"$LOG" 2>&1 &
 # wait briefly
 for i in 1 2 3 4 5; do
   if curl -fsS --max-time 0.3 "$URL" | grep -q "OpenCode Free Models Dashboard" 2>/dev/null; then

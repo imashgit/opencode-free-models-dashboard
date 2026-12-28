@@ -32,4 +32,4 @@ fi
 if command -v xdg-open >/dev/null 2>&1; then
   xdg-open "$URL" >/dev/null 2>&1 & disown || true
 fi
-/home/imash/miniforge3/bin/python3 -m webbrowser "$URL" >/dev/null 2>&1 & disown || true
+python3 -m webbrowser "$URL" >/dev/null 2>&1 & disown || true
