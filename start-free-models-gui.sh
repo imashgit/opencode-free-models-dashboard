@@ -11,7 +11,18 @@ if curl -fsS --max-time 0.3 "$URL" | grep -q "OpenCode Free Models Dashboard" 2>
   exit 0
 fi
 
-nohup python3 /home/imash/.config/opencode/free-models-gui.py --no-open >"$LOG" 2>&1 &
+# Find the GUI script: prefer copy in same directory, then fallback to common locations
+GUI_SCRIPT="free-models-gui.py"
+if [ ! -x "$(dirname "$0")/$GUI_SCRIPT" ]; then
+  for candidate in "$HOME/.config/opencode/free-models-gui.py" "/usr/local/bin/free-models-gui.py"; do
+    if [ -x "$candidate" ]; then
+      GUI_SCRIPT="$candidate"
+      break
+    fi
+  done
+fi
+
+nohup python3 "$(dirname "$0")/$GUI_SCRIPT" --no-open >"$LOG" 2>&1 &
 # wait briefly
 for i in 1 2 3 4 5; do
   if curl -fsS --max-time 0.3 "$URL" | grep -q "OpenCode Free Models Dashboard" 2>/dev/null; then
