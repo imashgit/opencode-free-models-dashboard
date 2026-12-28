@@ -23,7 +23,7 @@ OpenCode 用の無料モデル管理ダッシュボードです。
 - `refresh_free_models.py` / `refresh-free-models.sh` - 状態更新・早見表生成
 - `free-models-status.sh` - キー状態の簡易確認
 - `free-models-gui.py` - ローカルWeb GUI
-- `start-free-models-gui.sh` / `open-free-models-gui.sh` - GUI起動/ブラウザ起動
+-`open-free-models-gui.sh` - GUI起動/ブラウザ起動
 - `bin/opencode-wrapper.sh` - `opencode` 起動時にGUIを開くラッパー
 - `bin/free-models-gui` - GUI手動起動コマンド
 - `opencode.providers.example.json` - OpenCode provider設定例
@@ -63,3 +63,12 @@ free-models-gui
 
 - モデル/制限情報: [awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis)
 - ローカル使用量: `~/.local/share/opencode/opencode.db`（read-only）
+
+## ライセンスと注意
+
+- 本プロジェクトは MIT License のもとで公開されています。詳細は `LICENSE` を参照してください。
+- これは非公式の個人用ツールであり、OpenCode および掲載されている各プロバイダとは関係ありません。
+- モデルや制限に関する情報は `awesome-free-ai-apis` を参照しています（出典リンクは上記のデータソース欄を参照してください）。
+- 各プロバイダの無料枠は、その利用規約の範囲内でのみ利用してください。本ツールはレート制限や認証を回避するものではありません。
+- 利用率はローカルデータに基づく推定値です。
+- `bin/opencode-wrapper.sh` を `~/.local/bin/opencode` としてインストールし、`PATH` で本来の `opencode` より前に置くと、`opencode` コマンドはこのラッパーにシャドウされ、起動時に GUI が自動で開きます。インストールする前に、この動作を理解してください。
