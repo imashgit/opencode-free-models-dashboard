@@ -32,12 +32,13 @@ OpenCode 用の無料モデル管理ダッシュボードです。
 
 ```bash
 # ファイル配置
-mkdir -p ~/.config/opencode ~/.local/bin
+mkdir -p ~/.config/opencode ~/.local/bin ~/.local/share/applications
 cp refresh_free_models.py refresh-free-models.sh free-models-status.sh \
    free-models-gui.py start-free-models-gui.sh open-free-models-gui.sh \
    ~/.config/opencode/
 cp bin/free-models-gui ~/.local/bin/
 cp bin/opencode-wrapper.sh ~/.local/bin/opencode   # 既存 opencode を包むラッパー
+cp opencode-free-models-dashboard.desktop ~/.local/share/applications/
 chmod +x ~/.config/opencode/*.sh ~/.config/opencode/*.py ~/.local/bin/free-models-gui ~/.local/bin/opencode
 ```
 
