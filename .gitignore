@@ -1,0 +1,4 @@
+free-models.md
+*.db
+.env
+__pycache__/
