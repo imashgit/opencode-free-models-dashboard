@@ -11,9 +11,9 @@ check() {
   printf "%-18s %-8s %s\n" "$name" "$status" "$note"
 }
 
-# blockrun: key not required, but our config expects env var; any value works
+# BlockRun: check the provider's official documentation for current authentication requirements; use only as permitted by its terms.
 if [ -n "${BLOCKRUN_API_KEY:-}" ]; then bstat="OK"; else bstat="MISSING"; fi
-printf "%-18s %-8s %s\n" "blockrun-free" "$bstat" "No key needed. Use: export BLOCKRUN_API_KEY=free"
+printf "%-18s %-8s %s\n" "blockrun-free" "$bstat" "BlockRun: check the provider's official documentation for current authentication requirements; use only as permitted by its terms."
 
 check "groq-free" "GROQ_API_KEY" "30 RPM / ~1K req-day (model-dependent)"
 check "openrouter-free" "OPENROUTER_API_KEY" "20 RPM / 50 req-day (1000/day if \$10 topped up)"
