@@ -1,18 +1,6 @@
 {
   "mcp": {
     "servers": {
-      "browse": {
-        "type": "local",
-        "command": [
-          "/home/imash/.local/bin/browse",
-          "mcp"
-        ],
-        "cwd": "/home/imash",
-        "pool": true,
-        "environment": {
-          "OPENCODE_BROWSER_RUNTIME": "auto-update"
-        }
-      }
     }
   },
   "providers": {
